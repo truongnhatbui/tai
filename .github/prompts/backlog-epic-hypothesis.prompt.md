@@ -1,4 +1,9 @@
-# backlog-epic-hypothesis.md
+---
+agent: 'agent'
+description: 'Creates backlog epics in hypothesis format so teams can connect solution intent, expected outcomes, and validation criteria with consistent structure.'
+---
+
+# backlog-epic-hypothesis.prompt.md
 <!-- 
 ## Description:
 Creates backlog epics in hypothesis format so teams can connect solution intent,

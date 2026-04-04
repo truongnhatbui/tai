@@ -1,4 +1,9 @@
-# jobs-to-be-done.md
+---
+agent: 'agent'
+description: 'Uses a stable Jobs-to-be-Done (JTBD) canvas to explore what customers aretrying to achieve, where they struggle, and what outcomes they value most.'
+---
+
+# jobs-to-be-done.prompt.md
 <!--
 ## Description:
 Uses a stable Jobs-to-be-Done (JTBD) canvas to explore what customers are
